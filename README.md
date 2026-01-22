@@ -38,7 +38,7 @@ This project is a **multi-tenant POS and Inventory Management backend** built wi
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/mini-pos.git
+git clone https://github.com/anisdevsnet/mini-pos-backend.git
 cd mini-pos
 Install dependencies:
 
